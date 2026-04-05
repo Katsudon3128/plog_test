@@ -17,8 +17,6 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <div id="light-burst" class="light-burst" aria-hidden="true"></div>
-
     <button
       id="theme-toggle"
       class="desktop-shortcut"
@@ -31,6 +29,8 @@
     </button>
 
     <main class="app-shell">
+      <section id="app-layer" class="app-layer" aria-live="polite"></section>
+
       <section class="terminal-window" aria-label="Interactive terminal">
         <header class="terminal-header">
           <div class="window-controls" aria-hidden="true">
@@ -43,6 +43,8 @@
 
         <div class="terminal-body">
           <div id="terminal-output" class="terminal-output" aria-live="polite"></div>
+
+          <div id="command-shortcuts" class="command-shortcuts" aria-label="Quick commands"></div>
 
           <form id="terminal-form" class="terminal-input-row" autocomplete="off">
             <label class="prompt" for="terminal-input">guest@site:~$</label>
